@@ -3,6 +3,20 @@
 * 8.1.0 - in queue
 * 8.0.2 - latest
 
+## Releasing Process
+
+* Review and merge pull requests
+* Run the release script locally
+  * Build the library
+  * Build the official website
+* Submit a PR for release
+* Merge the PR to branch master
+* Launch a release on https://github.com/NG-ZORRO/ng-zorro-antd/releases
+* Publish the library to https://npmjs.com
+* Publish the official website to https://github.com/NG-ZORRO/ng-zorro.github.io
+* Update the official blog at https://github.com/NG-ZORRO/blog
+* Tweet about it, with links to the official website and the release note page
+
 ## Publishers
 
 The following members should take turns to release:
