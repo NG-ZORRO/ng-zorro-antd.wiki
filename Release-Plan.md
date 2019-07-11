@@ -23,7 +23,7 @@ The following members should take turns to release:
 
 > \* The acting publisher for the next version.
 
-* @vithinkxie
+* @vthinkxie
 * @simplejason
 * @hsuanxyz
 * @wenqi73
