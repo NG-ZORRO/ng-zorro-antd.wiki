@@ -14,7 +14,7 @@
 * Launch a release on https://github.com/NG-ZORRO/ng-zorro-antd/releases
 * Publish the library to https://npmjs.com
 * Publish the official website to https://github.com/NG-ZORRO/ng-zorro.github.io
-* Update the official blog at https://github.com/NG-ZORRO/blog
+* Update the official blog at https://github.com/NG-ZORRO/blog (for major and minor versions)
 * Tweet about it, with links to the official website and the release note page
 
 ## Publishers
