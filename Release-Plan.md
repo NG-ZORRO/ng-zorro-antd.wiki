@@ -2,10 +2,10 @@
 
 The following members should take turns to release:
 
-> * acting publisher for the next version
+> \* acting publisher for the next version
 
-@vithinkxie
-@simplejson
-@hsuanxyz
-@wenqi73
-@wendzhue *
+* @vithinkxie
+* @simplejson
+* @hsuanxyz
+* @wenqi73
+* @wendzhue *
