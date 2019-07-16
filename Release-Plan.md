@@ -1,6 +1,7 @@
 ## Versions
 
-* 8.1.0 - in queue
+* 8.0.4 - in queue
+* 8.0.3 - latest
 * 8.0.2 - latest
 
 ## Releasing Process
@@ -23,8 +24,8 @@ The following members should take turns to release:
 
 > \* The acting publisher for the next version.
 
-* @vthinkxie
+* @vthinkxie \*
 * @simplejason
 * @hsuanxyz
 * @wenqi73
-* @wendzhue *
+* @wendzhue
