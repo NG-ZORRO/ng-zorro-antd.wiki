@@ -25,8 +25,8 @@ The following members should take turns to release:
 
 > \* The acting publisher for the next version.
 
-* @vthinkxie \*
+* @vthinkxie 
 * @simplejason
 * @hsuanxyz
 * @wenqi73
-* @wendzhue
+* @wendzhue \*
