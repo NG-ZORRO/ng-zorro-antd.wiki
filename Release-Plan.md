@@ -2,8 +2,8 @@
 
 * 8.1.0
 * 8.0.4 - (expected on July 19th)
-* 8.0.3 - latest
-* 8.0.2 - latest
+* 8.0.3 - released
+* 8.0.2 - released
 
 ## Releasing Process
 
