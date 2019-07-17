@@ -1,6 +1,7 @@
-## Versions
+> ## Versions
 
-* 8.0.4 - in queue
+* 8.1.0
+* 8.0.4 - (expected on July 19th)
 * 8.0.3 - latest
 * 8.0.2 - latest
 
