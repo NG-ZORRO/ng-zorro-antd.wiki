@@ -6,5 +6,4 @@ If you are new to this project, we strongly recommend you to read [How to Contri
 
 ## FAQ
 
-* TypeScript Symlink Bug, Windows only. If you use Windows, you may encounter this bug. Please read [this comment](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564) for a solution and [this issue of TypeScript](https://github.com/microsoft/TypeScript/issues/29221).
-* 
+* TypeScript symlink bug. *Windows only*. If you use Windows, you may encounter this bug. Please read [this comment](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564) for a solution and [this issue of TypeScript](https://github.com/microsoft/TypeScript/issues/29221).
