@@ -6,4 +6,12 @@ If you are new to this project, we strongly recommend you to read [How to Contri
 
 ## FAQ
 
-* TypeScript symlink bug. *Windows only*. If you use Windows, you may encounter this bug. Please read [this comment](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564) for a solution. If you are curious about the underlying reason you can check [this issue of TypeScript](https://github.com/microsoft/TypeScript/issues/29221).
+#### TypeScript symlink bug. 
+
+*Windows only*. If you use Windows, you may encounter this bug. Please read [this comment](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564) for a solution. If you are curious about the underlying reason you can check [this issue of TypeScript](https://github.com/microsoft/TypeScript/issues/29221).
+
+This bug may produce log like this:
+
+```
+error TS2742: The inferred type of 'variableName' cannot be named without a reference to '..module/path'. This is likely not portable. A type annotation is necessary.
+```
