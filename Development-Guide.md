@@ -6,7 +6,7 @@ If you are new to this project, we strongly recommend you to read [How to Contri
 
 ## FAQ
 
-#### TypeScript symlink bug. 
+#### TypeScript symlink bug
 
 This bug may produce log like this:
 
