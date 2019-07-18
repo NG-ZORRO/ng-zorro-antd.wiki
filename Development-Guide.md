@@ -1,0 +1,10 @@
+## Welcome
+
+Welcome to join in the development of ng-zorro-antd.
+
+If you are new to this project, we strongly recommend you to read [How to Contribute](https://ng.ant.design/docs/contributing/en) section on our official website. And you can find [the Chinese version](https://ng.ant.design/docs/contributing/zh) here.
+
+## FAQ
+
+* TypeScript Symlink Bug, Windows only. If you use Windows, you may encounter this bug. Please read [this comment](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564) for a solution and [this issue of TypeScript](https://github.com/microsoft/TypeScript/issues/29221).
+* 
