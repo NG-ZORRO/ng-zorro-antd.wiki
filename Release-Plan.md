@@ -30,3 +30,4 @@ The following members should take turns to release:
 * @hsuanxyz
 * @wenqi73
 * @wendzhue 
+* @chensimeng
