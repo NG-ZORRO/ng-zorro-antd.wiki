@@ -8,11 +8,12 @@
 ## Releasing Process
 
 * Review and merge pull requests
-* Run the release script locally
+* Run the release script locally `npm run stage-release`
+  * Change version number
+  * Edit changelog
   * Build the library
   * Build the official website
-* Submit a PR for release
-* Run the publish script, edit changelog and others
+* Submit a PR for releasing
 * Merge the PR to branch master
 * Launch a release on https://github.com/NG-ZORRO/ng-zorro-antd/releases
 * Publish the library to https://npmjs.com
