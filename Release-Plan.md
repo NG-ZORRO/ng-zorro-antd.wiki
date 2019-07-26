@@ -12,6 +12,7 @@
   * Build the library
   * Build the official website
 * Submit a PR for release
+* Run the publish script, edit changelog and others
 * Merge the PR to branch master
 * Launch a release on https://github.com/NG-ZORRO/ng-zorro-antd/releases
 * Publish the library to https://npmjs.com
