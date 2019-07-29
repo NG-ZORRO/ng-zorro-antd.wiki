@@ -1,5 +1,6 @@
 > ## Versions
 
+* 8.1.1 - released
 * 8.1.0 - released
 * 8.0.3 - released
 * 8.0.2 - released
@@ -26,9 +27,9 @@ The following members should take turns to release:
 
 > \* The acting publisher for the next version.
 
-* @vthinkxie 
+* @vthinkxie \*
 * @simplejason
 * @hsuanxyz
 * @wenqi73
 * @wendzhue 
-* @chensimeng \*
+* @chensimeng 
