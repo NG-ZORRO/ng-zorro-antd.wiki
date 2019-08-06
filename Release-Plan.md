@@ -1,9 +1,3 @@
-> ## Versions
-
-* 8.1.1 - released
-* 8.1.0 - released
-* 8.0.3 - released
-* 8.0.2 - released
 
 ## Releasing Process
 
