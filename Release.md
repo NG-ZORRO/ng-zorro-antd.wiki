@@ -20,10 +20,8 @@
 
 The following members should take turns to release:
 
-> \* The acting publisher for the next version.
-
 * @vthinkxie 
-* @simplejason \*
+* @simplejason
 * @hsuanxyz
 * @wenqi73
 * @wendzhue 
