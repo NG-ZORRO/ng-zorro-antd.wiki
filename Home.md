@@ -12,5 +12,5 @@ Welcome to the Wiki of ng-zorro-antd!
 
 ## Other
 
-[Official Blog](https://ng.ant.design)
+[Official Blog](https://ng.ant.design/blog/en) / [官方博客](https://ng.ant.design/blog)
 
