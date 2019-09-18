@@ -12,5 +12,5 @@
 error TS2742: The inferred type of 'variableName' cannot be named without a reference to '..module/path'. This is likely not portable. A type annotation is necessary.
 ```
 
-如果你使用 Window，你可能会遇到这个 bug，请阅读[这个](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564)寻找解决方案。如果你好奇底下的原因，你可以查看 [TypeScript 的这个 issue](https://github.com/microsoft/TypeScript/issues/29221)。
+如果你使用 Windows 操作系统，你可能会遇到这个 bug，请阅读[这里](https://github.com/NG-ZORRO/ng-zorro-antd/pull/2798#issuecomment-455094564)寻找解决方案。如果你对底层原因感到好奇，你可以查看 [TypeScript 的这个 issue](https://github.com/microsoft/TypeScript/issues/29221)。
 
