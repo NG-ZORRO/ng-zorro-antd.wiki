@@ -1,6 +1,6 @@
 ## 欢迎
 
-欢迎参与 ng-zorro-antd 的开发，如果你是第一次向 ng-zorro-antd 贡献代码，我们强烈推荐你先阅读我们官网的[贡献指南](https://ng.ant.design/docs/contributing/zh) 部分。
+欢迎参与 ng-zorro-antd 的开发，如果你是第一次向 ng-zorro-antd 贡献代码，我们强烈推荐你先阅读我们官网的[贡献指南](https://ng.ant.design/docs/contributing/zh)部分。
 
 ## FAQ
 
