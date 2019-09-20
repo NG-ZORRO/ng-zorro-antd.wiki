@@ -21,7 +21,7 @@
 * Update the official blog at https://github.com/NG-ZORRO/blog (for major and minor versions)
 * Tweet about it, with links to the official website and the release note page
 
-## Publishers
+## Packers
 
 The following members should take turns to release:
 
