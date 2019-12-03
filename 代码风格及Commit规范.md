@@ -1,5 +1,3 @@
-# 项目规范指南
-
 ## 1 代码风格
 
 整体代码风格符合 [Angular Style Guide](https://angular.io/guide/styleguide)，并借助 [prettier](https://prettier.io/) 和 [tslint](https://github.com/palantir/tslint) 及 [tsconfig](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) 进行代码风格检查和自动格式化。
