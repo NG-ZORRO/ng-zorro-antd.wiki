@@ -41,17 +41,13 @@
 
 ## 2 Commit 规范
 
-### 2.1 Angular Commit Message Guidelines
+项目使用 [Angular Commit Message Guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-guidelines) 标准规范，所有的 commit 均包含 header、body 和 footer 三个部分
 
-* 项目使用 [Angular Commit Message Guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-guidelines) 标准规范，所有的 commit 均包含 header、body 和 footer 三个部分
-
-### 2.2 规范检查
-
-#### 2.2.1 提交时的规范检查
+### 2.1 提交时的规范检查
 
 * commit 时使用 [husky](https://github.com/typicode/husky) 和 [commitlint](https://github.com/conventional-changelog/commitlint#readme) 对 commit log 进行规范检查。
 
-#### 2.2.2 ci 时规范检查
+### 2.2 ci 时规范检查
 
 * semantic-pull-requests: https://github.com/zeke/semantic-pull-requests
 
