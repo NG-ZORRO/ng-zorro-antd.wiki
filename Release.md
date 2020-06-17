@@ -10,14 +10,20 @@
 * Run the release script locally `npm run stage-release`
   * Change version number
   * Edit changelog
-  * Build the library
-  * Build the official website
+  * Push library release
 * Submit a PR for releasing
-* Merge the PR to branch master
-* Launch a release on https://github.com/NG-ZORRO/ng-zorro-antd/releases
-* Publish the library to https://npmjs.com
-* Publish the official website to https://github.com/NG-ZORRO/ng-zorro.github.io
+* After successful CI, go to azure pipe, click below to enter the release
+
+![image](https://user-images.githubusercontent.com/23337087/82567213-a6e79b80-9baf-11ea-89d9-b9decaaf6c81.png)
+
+* Click 'Publish' button to publish NPM, need to approve
+
+![image](https://user-images.githubusercontent.com/23337087/82567438-f4640880-9baf-11ea-8500-f6b32f48dfb2.png)
+
+* Click 'Deploy' button to update website
   * You can wait for the cron to update the website automatically or you can login in to that server using the username and password we shared internally
+* Merge the release PR to branch master
+* Launch a release on https://github.com/NG-ZORRO/ng-zorro-antd/releases
 * Update the official blog at https://github.com/NG-ZORRO/blog (for major and minor versions)
 * Tweet about it, with links to the official website and the release note page
 
