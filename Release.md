@@ -4,7 +4,7 @@
 * Monthly release: minor version every month for new features.
 * Major version release is not included in this schedule for breaking change and new features.
 
-## Releasing Process
+## Releasing Process(building on azure)
 
 * Review and merge pull requests
 * Run the release script locally `npm run stage-release`
