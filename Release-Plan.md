@@ -4,9 +4,21 @@
 > todo
 ---
 ## 版本发布流程（中文文档）
+
 ### 准备工作
 - 发布前标记需要合并的 PR: `PR: target-minor` | `PR: target-major`
 - 同步 review 同学完成合并（确认无问题直接 Squash 合并）
+
+### 大版本发布 CheckList
+
+需要更新以下地方版本号相关的内容（中英文文档）：
+
+- [ ] README.md
+- [ ] docs/introduce.md
+- [ ] docs/migration-v{xx}.md
+- [ ] scripts/prerender/route-paths.txt
+- [ ] site/**/app/online-ide/online-ide.service.ts
+- [ ] site/**/app/header/header.component.ts
 
 ### 开始发布
 > upstream 名称自行确定，重置或创建新分支均可
