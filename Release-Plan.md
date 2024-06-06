@@ -6,10 +6,13 @@
 ## 版本发布流程（中文文档）
 
 ### 准备工作
+
+#### 合并需要发布的 PR
+
 - 发布前标记需要合并的 PR: `PR: target-minor` | `PR: target-major`
 - 同步 review 同学完成合并（确认无问题直接 Squash 合并）
 
-### 大版本发布 CheckList
+#### 大版本发布 CheckList
 
 需要更新以下地方版本号相关的内容（中英文文档）：
 
