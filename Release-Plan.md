@@ -38,7 +38,7 @@ $ npm run stage-release
 ### 社区 PR
 本地执行完成会自动创建一个分支推送到 github，这时前往 https://github.com/NG-ZORRO/ng-zorro-antd/pulls 即可创建新的 PR，等待 CI 完成后合并到 master
 
-**以上工作完成后通知 @simplejason 完成 npm 版本更新及官网更新，同步创建新的 release note 及帮助群公告**
+**以上工作完成后通知 @simplejason / @laffery 完成 npm 版本更新及官网更新，同步创建新的 release note 及帮助群公告**
 
 ### 发布同学
 - @vthinkxie
@@ -47,3 +47,4 @@ $ npm run stage-release
 - @wenqi73
 - @wendzhue
 - @OriginRing
+- @laffery
