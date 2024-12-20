@@ -43,8 +43,5 @@ $ npm run stage-release
 ### 发布同学
 - @vthinkxie
 - **@simplejason**
-- @hsuanxyz 
-- @wenqi73
-- @wendzhue
 - @OriginRing
 - @laffery
