@@ -37,7 +37,5 @@ The following members should take turns to release:
 
 * @vthinkxie 
 * @simplejason
-* @hsuanxyz
-* @wenqi73
-* @wendzhue 
-* @chensimeng 
+* @laffery
+* @OriginRing
