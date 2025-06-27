@@ -23,6 +23,8 @@
 - [ ] site/**/app/online-ide/files/package.json.ts
 - [ ] site/**/app/header/header.component.ts
 
+此外，运行 https://github.com/NG-ZORRO/archive-docs/actions/workflows/archive.yml 工作流以将旧版本官网文档归档。
+
 ### 开始发布
 > upstream 名称自行确定，重置或创建新分支均可
 
