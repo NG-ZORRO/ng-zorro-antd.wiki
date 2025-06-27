@@ -20,7 +20,7 @@
 - [ ] docs/introduce.md
 - [ ] docs/migration-v{xx}.md
 - [ ] scripts/prerender/route-paths.txt
-- [ ] site/**/app/online-ide/online-ide.service.ts
+- [ ] site/**/app/online-ide/files/package.json.ts
 - [ ] site/**/app/header/header.component.ts
 
 ### 开始发布
